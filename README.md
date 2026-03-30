@@ -66,6 +66,14 @@ No requiere instalación, backend ni conexión a APIs externas.
 
 ![OSINT Search Tool](screenshot1.jpg)
 
+## 📸 Screenshots
+![0](Looking_For_People.JPG)
+![1](Looking_For_People1.JPG)
+![2](Looking_For_People2.JPG)
+![3](Looking_For_People3.JPG)
+![4](Looking_For_People4.JPG)
+![5](Looking_For_People5.JPG)
+
 ---
 
 ## 🌐 Deploy en Netlify
